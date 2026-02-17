@@ -1,0 +1,25 @@
+# Rust / Rust
+/target
+**/*.rs.bk
+Cargo.lock
+
+# IDE / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS / 操作系统
+.DS_Store
+Thumbs.db
+
+# Logs / 日志
+*.log
+
+# Environment / 环境变量
+.env
+.env.local
+
+# Build output / 构建输出 (keep dist/ for distribution / 保留 dist/ 用于分发)
+# dist/
