@@ -1,0 +1,23 @@
+[package]
+name = "swift"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+dioxus = { version = "0.5", features = ["desktop"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["json", "multipart", "cookies"] }
+tokio = { version = "1", features = ["full"] }
+futures-util = "0.3"
+mime_guess = "2"
+dirs = "5"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = "0.4"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
